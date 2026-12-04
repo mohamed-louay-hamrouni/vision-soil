@@ -95,6 +95,23 @@ Mr. Hazem Kalboussi
 This project was presented at Esprit 2025 .
 ---
 
+---
+
+## 👥 Team & my contribution
+
+VisionSoil was built by a team of four students at ESPRIT School of Engineering (2025):
+
+- **Hamza Ayed** — [@hamzaca01](https://github.com/hamzaca01)
+- **Abir Zitoun** — [@abirzitoun](https://github.com/abirzitoun)
+- **Syrine Majdoub** — [@Syrinemaj](https://github.com/Syrinemaj)
+- **Mohamed Louay Hamrouni** — [@mohamed-louay-hamrouni](https://github.com/mohamed-louay-hamrouni)
+
+The original repository is [abirzitoun/Vision-Soil](https://github.com/abirzitoun/Vision-Soil). This copy keeps the full commit history with each author's commits; compiled STM32 build files were removed, and the training notebook (471 MB with its outputs, stored with Git LFS) stays in the [original repository](https://github.com/abirzitoun/Vision-Soil/tree/main/IA%20CODE_FOR_TRAIN).
+
+**My part:** the AI module for plant health — leaf disease detection with **YOLOv4-tiny** (`yolov4-tinyLEAF/`) and the model training notebook.
+
+---
+
 ## Keywords  
 - smart-agriculture  
 - robotics  
